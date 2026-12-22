@@ -322,6 +322,9 @@ final class Zinn_Migrate_Package {
 		if ( true !== $closed ) {
 			return array( 'error' => __( 'We could not open the package file for writing.', 'zinn-migrate' ) );
 		}
+		if ( isset( $state['error'] ) ) {
+			return $state;
+		}
 		$state['bytes'] = file_exists( $path ) ? (int) filesize( $path ) : 0;
 		update_option( self::STATE, $state, false );
 		return $state;
@@ -381,9 +384,15 @@ final class Zinn_Migrate_Package {
 		if ( 0 === (int) $state['table'] && 0 === (int) $state['offset'] ) {
 			file_put_contents( $sql, "-- Zinn® Migrate export\nSET NAMES utf8mb4;\nSET sql_mode = 'NO_AUTO_VALUE_ON_ZERO';\n" ); // phpcs:ignore WordPress.WP.AlternativeFunctions
 		}
+		// A later window cannot recreate the rows written by earlier requests.
+		if ( ! is_file( $sql ) || ! filesize( $sql ) ) {
+			return array( 'error' => __( 'We could not write the database export.', 'zinn-migrate' ) );
+		}
 		$index = (int) $state['table'];
 		if ( $index >= count( $tables ) ) {
-			$zip->addFile( $sql, 'database.sql' );
+			if ( ! $zip->addFile( $sql, 'database.sql' ) ) {
+				return array( 'error' => __( 'We could not write the database export.', 'zinn-migrate' ) );
+			}
 			$state['stage'] = 'done';
 			$state['done']  = true;
 			$state['url']   = self::archive_url( $state['token'] );
@@ -394,12 +403,15 @@ final class Zinn_Migrate_Package {
 		// phpcs:ignore WordPress.WP.AlternativeFunctions -- `WP_Filesystem`'s API is
 		// whole-file, and the whole file here is the customer's database. Appending row
 		// windows to a handle is the entire reason this export survives a 128M host.
-		$handle = fopen( $sql, 'a' ); // phpcs:ignore WordPress.WP.AlternativeFunctions
+		$handle = fopen( $sql, 'r+b' ); // phpcs:ignore WordPress.WP.AlternativeFunctions
 		if ( false === $handle ) {
 			$state['error'] = __( 'We could not write the database export.', 'zinn-migrate' );
 			return $state;
 		}
 		try {
+			if ( 0 !== fseek( $handle, 0, SEEK_END ) ) {
+				return array( 'error' => __( 'We could not write the database export.', 'zinn-migrate' ) );
+			}
 			if ( 0 === $offset ) {
 				$create = $wpdb->get_row( "SHOW CREATE TABLE `{$table}`", ARRAY_N ); // phpcs:ignore WordPress.DB
 				fwrite( $handle, "\nDROP TABLE IF EXISTS `{$table}`;\n" . ( $create[1] ?? '' ) . ";\n" ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_fwrite -- `WP_Filesystem`'s API is whole-file, and the whole file here is the customer's database. Appending row windows to a handle is the entire reason this export survives a 128M host.
