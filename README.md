@@ -15,7 +15,7 @@ Both are the same file. The download page is the canonical one: it is served fro
 
 | | |
 |---|---|
-| Version | `1.2.17` |
+| Version | `1.2.18` |
 | Requires WordPress | 6.6 or later |
 | Tested up to | WordPress **7.2** |
 | Requires PHP | 8.2 or later |
