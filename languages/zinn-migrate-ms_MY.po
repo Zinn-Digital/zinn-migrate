@@ -144,7 +144,10 @@ msgstr "Tiada pakej yang sedang dibina. Mulakan satu terlebih dahulu."
 msgid "We could not open the package file for writing."
 msgstr "Kami tidak dapat membuka fail pakej untuk ditulis."
 
-#: includes/class-zinn-migrate-package.php:399
+#: includes/class-zinn-migrate-package.php:389
+#: includes/class-zinn-migrate-package.php:394
+#: includes/class-zinn-migrate-package.php:408
+#: includes/class-zinn-migrate-package.php:413
 msgid "We could not write the database export."
 msgstr "Kami tidak dapat menulis eksport pangkalan data."
 
@@ -248,8 +251,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-migrate-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "Pengehosan aplikasi percuma: pasang repositori Git atau bekas ke alamat HTTPS langsung dengan domain anda sendiri."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "Pengehosan aplikasi: letakkan repo Git atau kontena dalam talian pada alamat HTTPS langsung. Aplikasi pertama anda adalah percuma."
 
 #: includes/class-zinn-migrate-promo.php:680
 msgid "Zinn® cloud servers"

@@ -144,7 +144,10 @@ msgstr "没有正在构建的包。请先开始一个。"
 msgid "We could not open the package file for writing."
 msgstr "我们无法打开软件包文件以进行写入。"
 
-#: includes/class-zinn-migrate-package.php:399
+#: includes/class-zinn-migrate-package.php:389
+#: includes/class-zinn-migrate-package.php:394
+#: includes/class-zinn-migrate-package.php:408
+#: includes/class-zinn-migrate-package.php:413
 msgid "We could not write the database export."
 msgstr "我们无法写入数据库导出文件。"
 
@@ -248,8 +251,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-migrate-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "免费应用网站托管：使用您自己的域名将 Git 仓库或容器部署到实时 HTTPS 地址。"
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "应用网站托管：在可访问的 HTTPS 地址上将 Git 仓库或容器上线。您的第一个应用是免费的。"
 
 #: includes/class-zinn-migrate-promo.php:680
 msgid "Zinn® cloud servers"

@@ -144,7 +144,10 @@ msgstr "Жоден пакет не збирається. Спочатку зап
 msgid "We could not open the package file for writing."
 msgstr "Не вдалося відкрити файл пакета для запису."
 
-#: includes/class-zinn-migrate-package.php:399
+#: includes/class-zinn-migrate-package.php:389
+#: includes/class-zinn-migrate-package.php:394
+#: includes/class-zinn-migrate-package.php:408
+#: includes/class-zinn-migrate-package.php:413
 msgid "We could not write the database export."
 msgstr "Не вдалося записати експорт бази даних."
 
@@ -248,8 +251,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-migrate-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "Безкоштовний хостинг застосунків: розгорніть репозиторій Git або контейнер на робочій адресі HTTPS із власним доменом."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "Хостинг застосунку: розмістіть репозиторій Git або контейнер в інтернеті за активною адресою HTTPS. Ваш перший застосунок безкоштовний."
 
 #: includes/class-zinn-migrate-promo.php:680
 msgid "Zinn® cloud servers"

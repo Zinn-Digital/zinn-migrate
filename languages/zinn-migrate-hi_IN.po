@@ -144,7 +144,10 @@ msgstr "कोई पैकेज नहीं बनाया जा रहा 
 msgid "We could not open the package file for writing."
 msgstr "हम पैकेज फ़ाइल को लिखने के लिए नहीं खोल सके।"
 
-#: includes/class-zinn-migrate-package.php:399
+#: includes/class-zinn-migrate-package.php:389
+#: includes/class-zinn-migrate-package.php:394
+#: includes/class-zinn-migrate-package.php:408
+#: includes/class-zinn-migrate-package.php:413
 msgid "We could not write the database export."
 msgstr "हम डेटाबेस निर्यात नहीं लिख सके।"
 
@@ -248,8 +251,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-migrate-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "मुफ़्त ऐप होस्टिंग: अपने खुद के डोमेन के साथ लाइव HTTPS पते पर Git रिपॉजिटरी या कंटेनर परिनियोजित करें।"
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "ऐप होस्टिंग: एक लाइव HTTPS पते पर Git रेपो या कंटेनर को ऑनलाइन रखें। आपका पहला ऐप निःशुल्क है।"
 
 #: includes/class-zinn-migrate-promo.php:680
 msgid "Zinn® cloud servers"

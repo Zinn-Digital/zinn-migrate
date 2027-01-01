@@ -144,7 +144,10 @@ msgstr "빌드 중인 패키지가 없습니다. 먼저 하나를 시작하십�
 msgid "We could not open the package file for writing."
 msgstr "패키지 파일을 쓰기용으로 열 수 없습니다."
 
-#: includes/class-zinn-migrate-package.php:399
+#: includes/class-zinn-migrate-package.php:389
+#: includes/class-zinn-migrate-package.php:394
+#: includes/class-zinn-migrate-package.php:408
+#: includes/class-zinn-migrate-package.php:413
 msgid "We could not write the database export."
 msgstr "데이터베이스 내보내기를 기록할 수 없습니다."
 
@@ -248,8 +251,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-migrate-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "무료 앱 호스팅: 고유한 도메인을 사용하여 Git 저장소 또는 컨테이너를 라이브 HTTPS 주소에 배포하세요."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "앱 호스팅: 실시간 HTTPS 주소로 Git 저장소나 컨테이너를 온라인에 게시하세요. 첫 번째 앱은 무료입니다."
 
 #: includes/class-zinn-migrate-promo.php:680
 msgid "Zinn® cloud servers"

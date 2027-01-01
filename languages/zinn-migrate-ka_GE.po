@@ -144,7 +144,10 @@ msgstr "პაკეტი არ იგება. ჯერ დაიწყე�
 msgid "We could not open the package file for writing."
 msgstr "ვერ მოხერხდა პაკეტის ფაილის გახსნა ჩასაწერად."
 
-#: includes/class-zinn-migrate-package.php:399
+#: includes/class-zinn-migrate-package.php:389
+#: includes/class-zinn-migrate-package.php:394
+#: includes/class-zinn-migrate-package.php:408
+#: includes/class-zinn-migrate-package.php:413
 msgid "We could not write the database export."
 msgstr "მონაცემთა ბაზის ექსპორტის ჩაწერა ვერ მოხერხდა."
 
@@ -248,8 +251,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-migrate-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "აპლიკაციის უფასო ჰოსტინგი: განათავსეთ Git საცავი ან კონტეინერი პირდაპირ HTTPS მისამართზე თქვენი საკუთარი დომენით."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "აპლიკაციის ჰოსტინგი: განათავსეთ Git საცავი ან კონტეინერი ონლაინ პირდაპირ HTTPS მისამართზე. თქვენი პირველი აპლიკაცია უფასოა."
 
 #: includes/class-zinn-migrate-promo.php:680
 msgid "Zinn® cloud servers"

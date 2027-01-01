@@ -145,7 +145,10 @@ msgstr "Ma jiro baakidh la dhisayo. Marka hore mid billow."
 msgid "We could not open the package file for writing."
 msgstr "Waan furi weynay faylka xirmada si wax loogu qoro."
 
-#: includes/class-zinn-migrate-package.php:399
+#: includes/class-zinn-migrate-package.php:389
+#: includes/class-zinn-migrate-package.php:394
+#: includes/class-zinn-migrate-package.php:408
+#: includes/class-zinn-migrate-package.php:413
 msgid "We could not write the database export."
 msgstr "Ma aanan awoodin inaan qorno dhoofinta xog-ururinta."
 
@@ -249,8 +252,8 @@ msgid "Zinn® Deploy"
 msgstr "Zinn® Deploy"
 
 #: includes/class-zinn-migrate-promo.php:676
-msgid "Free app hosting: deploy a Git repo or container to a live HTTPS address with your own domain."
-msgstr "Hosting app lacag la'aan ah: geey bakhaarka Git ama weelka cinwaanka tooska ah ee HTTPS adigoo isticmaalaya domain-kaaga."
+msgid "App hosting: put a Git repo or container online at a live HTTPS address. Your first app is free."
+msgstr "App martigelinta: geli Git repo ama weel khadka tooska ah cinwaanka tooska ah ee HTTPS. App kaaga ugu horreeya waa bilaash."
 
 #: includes/class-zinn-migrate-promo.php:680
 msgid "Zinn® cloud servers"
